@@ -1,0 +1,257 @@
+body{
+    background:#f4f4f4;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+h1{
+    font-weight:bold;
+}
+
+h2{
+    color:#0d6efd;
+}
+
+nav a{
+    text-decoration:none;
+}
+
+nav a:hover{
+    color:yellow;
+}
+.card{
+    transition:0.3s;
+    border-radius:15px;
+}
+
+.card:hover{
+    transform:scale(1.05);
+    box-shadow:0 10px 20px rgba(0,0,0,.3);
+}
+
+.card img{
+    max-height:350px;
+    object-fit:cover;
+
+}
+
+header img{
+    border-radius:10px;
+}
+.hero{
+    background: linear-gradient(135deg, #3a1f1f, #5a2a6a, #8e245f);
+}.hero{
+    background: linear-gradient(
+        135deg,
+        #f8bbd0,
+        #f48fb1,
+        #ce93d8
+    );
+}
+
+.hero h2{
+    color:white;
+    font-weight:bold;
+}
+.hero{
+    background: linear-gradient(135deg,#4a148c,#880e4f,#ad1457);
+}
+.card{
+
+border:none;
+
+border-radius:20px;
+
+overflow:hidden;
+
+transition:.4s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0px 15px 30px rgba(0,0,0,.25);
+
+}
+
+.card img{
+
+height:360px;
+
+object-fit:cover;
+
+}
+
+.btn{
+
+border-radius:30px;
+
+}
+
+.navbar{
+
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+
+}
+/* ===== MODO OSCURO ===== */
+
+.modo-oscuro{
+    background-color:#121212;
+    color:white;
+}
+
+.modo-oscuro .card{
+    background:#1f1f1f;
+    color:white;
+}
+
+.modo-oscuro .navbar{
+    background:#000 !important;
+}
+
+.modo-oscuro footer{
+    background:#000 !important;
+}
+
+.modo-oscuro .form-control{
+    background:#2c2c2c;
+    color:white;
+    border:1px solid #666;
+}
+
+.modo-oscuro .form-control::placeholder{
+    color:#ccc;
+}
+
+.modo-oscuro .btn-outline-light{
+    color:white;
+    border-color:white;
+}
+.modo-oscuro{
+    background-color:#121212 !important;
+    color:white !important;
+}
+
+.modo-oscuro main{
+    background-color:#121212 !important;
+}
+
+.modo-oscuro section{
+    background-color:#121212 !important;
+}
+
+.modo-oscuro .card{
+    background-color:#222 !important;
+    color:white !important;
+}
+
+.modo-oscuro .card p,
+.modo-oscuro .card h5,
+.modo-oscuro h1,
+.modo-oscuro h2,
+.modo-oscuro p{
+    color:white !important;
+}
+
+.modo-oscuro .btn-primary{
+    background-color:#0d6efd;
+}
+/* HERO EN MODO OSCURO */
+
+.modo-oscuro .hero{
+    background:linear-gradient(135deg,#000,#222,#444);
+}
+
+.modo-oscuro a{
+    color:white;
+}
+
+.modo-oscuro .nav-link{
+    color:white !important;
+}
+
+.modo-oscuro .navbar-brand{
+    color:white !important;
+}
+
+.modo-oscuro{
+    transition:.4s;
+}
+
+.card{
+    transition:.4s;
+}
+/* ===== MODO OSCURO COMPLETO ===== */
+
+body.modo-oscuro{
+    background:#121212 !important;
+    color:#ffffff !important;
+}
+
+body.modo-oscuro .container{
+    color:#ffffff;
+}
+
+body.modo-oscuro .hero{
+    background:linear-gradient(135deg,#111,#222,#333) !important;
+}
+
+body.modo-oscuro .card{
+    background:#1e1e1e !important;
+    color:#ffffff !important;
+}
+
+body.modo-oscuro .card-title,
+body.modo-oscuro .card p,
+body.modo-oscuro h1,
+body.modo-oscuro h2,
+body.modo-oscuro h3,
+body.modo-oscuro .lead{
+    color:#ffffff !important;
+}
+
+body.modo-oscuro .navbar{
+    background:#000000 !important;
+}
+
+body.modo-oscuro footer{
+    background:#000000 !important;
+}
+
+body.modo-oscuro .btn-warning{
+    color:#000;
+}
+.btn-light{
+    border-radius:50%;
+    width:45px;
+    height:45px;
+    font-size:22px;
+    transition:0.3s;
+}
+
+.btn-light:hover{
+    transform:scale(1.15);
+}
+.estrellas{
+    font-size:28px;
+    color:gold;
+    cursor:pointer;
+    margin:10px 0;
+}
+
+.estrellas span{
+    margin-right:4px;
+}
+/* Botón volver arriba */
+#btnArriba{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: block;
+    border-radius: 50%;
+    width: 55px;
+    height: 55px;
+    font-size: 22px;
+    z-index: 1000;
+}
