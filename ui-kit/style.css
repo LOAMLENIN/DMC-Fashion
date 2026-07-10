@@ -1,0 +1,334 @@
+/* =====================================================
+   DESIGN SYSTEM - SISTEMA HELP DESK
+   ===================================================== */
+
+/* Variables CSS */
+
+:root {
+    --color-primario: #2563eb;
+    --color-primario-oscuro: #1d4ed8;
+
+    --color-secundario: #475569;
+    --color-secundario-oscuro: #334155;
+
+    --color-exito: #16a34a;
+    --color-exito-claro: #dcfce7;
+
+    --color-advertencia: #f59e0b;
+    --color-advertencia-claro: #fef3c7;
+
+    --color-error: #dc2626;
+    --color-error-oscuro: #b91c1c;
+    --color-error-claro: #fee2e2;
+
+    --color-fondo: #f1f5f9;
+    --color-superficie: #ffffff;
+    --color-texto: #1e293b;
+    --color-borde: #cbd5e1;
+
+    --fuente-principal: Arial, Helvetica, sans-serif;
+
+    --radio-pequeno: 6px;
+    --radio-medio: 10px;
+    --radio-grande: 16px;
+
+    --sombra-suave: 0 4px 12px rgb(15 23 42 / 10%);
+    --sombra-media: 0 8px 24px rgb(15 23 42 / 15%);
+
+    --transicion: 0.25s ease;
+}
+
+/* Modelo de cajas */
+
+*,
+*::before,
+*::after{
+    box-sizing:border-box;
+}
+
+/* Estilos generales */
+
+body{
+    margin:0;
+    font-family:var(--fuente-principal);
+    background:var(--color-fondo);
+    color:var(--color-texto);
+    line-height:1.6;
+}
+
+.contenedor{
+    width:min(1100px,90%);
+    margin:auto;
+}
+
+.encabezado{
+    padding:45px;
+    text-align:center;
+    color:white;
+    background:linear-gradient(135deg,#2563eb,#1e3a8a);
+}
+
+.encabezado h1{
+    margin-bottom:10px;
+}
+
+.seccion{
+    background:white;
+    margin:35px 0;
+    padding:30px;
+    border-radius:16px;
+    box-shadow:var(--sombra-suave);
+}
+
+.seccion h2{
+    margin-top:0;
+    color:var(--color-primario);
+}
+
+/* Paleta */
+
+.paleta{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:15px;
+}
+
+.muestra-color{
+    padding:25px;
+    color:white;
+    border-radius:10px;
+    min-height:120px;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-end;
+}
+
+.primario{
+    background:#2563eb;
+}
+
+.secundario{
+    background:#475569;
+}
+
+.exito{
+    background:#16a34a;
+}
+
+.advertencia{
+    background:#f59e0b;
+    color:black;
+}
+
+.error{
+    background:#dc2626;
+}
+
+/* Botones */
+
+.grupo-componentes{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.btn{
+    padding:12px 22px;
+    border:none;
+    border-radius:6px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-2px);
+}
+
+.btn:focus{
+    outline:none;
+    box-shadow:0 0 0 4px rgba(37,99,235,.25);
+}
+
+.btn-primario{
+    background:#2563eb;
+    color:white;
+}
+
+.btn-primario:hover{
+    background:#1d4ed8;
+}
+
+.btn-secundario{
+    background:#475569;
+    color:white;
+}
+
+.btn-secundario:hover{
+    background:#334155;
+}
+
+.btn-peligro{
+    background:#dc2626;
+    color:white;
+}
+
+.btn-peligro:hover{
+    background:#b91c1c;
+}
+
+/* Formularios */
+
+.formulario{
+    max-width:700px;
+}
+
+.grupo-formulario{
+    margin-bottom:20px;
+}
+
+.grupo-formulario label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:bold;
+}
+
+.grupo-formulario input,
+.grupo-formulario select,
+.grupo-formulario textarea{
+
+    width:100%;
+    padding:12px;
+    border:1px solid #cbd5e1;
+    border-radius:6px;
+    transition:.3s;
+}
+
+.grupo-formulario input:focus,
+.grupo-formulario select:focus,
+.grupo-formulario textarea:focus{
+
+    outline:none;
+    border-color:#2563eb;
+    box-shadow:0 0 0 4px rgba(37,99,235,.20);
+}
+
+/* Tarjetas */
+
+.contenedor-tarjetas{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.tarjeta{
+
+    background:white;
+    padding:22px;
+    border-radius:12px;
+    box-shadow:var(--sombra-suave);
+    transition:.3s;
+}
+
+.tarjeta:hover{
+
+    transform:translateY(-5px);
+    box-shadow:var(--sombra-media);
+}
+
+.tarjeta-encabezado{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* Badges */
+
+.badge{
+
+    padding:6px 12px;
+    border-radius:50px;
+    font-size:.8rem;
+    font-weight:bold;
+}
+
+.badge-alta{
+
+    background:#fee2e2;
+    color:#991b1b;
+}
+
+.badge-media{
+
+    background:#fef3c7;
+    color:#92400e;
+}
+
+.badge-baja{
+
+    background:#dcfce7;
+    color:#166534;
+}
+
+/* Alertas */
+
+.alerta{
+
+    padding:15px;
+    margin:15px 0;
+    border-left:5px solid;
+    border-radius:6px;
+}
+
+.alerta-exito{
+
+    background:#dcfce7;
+    border-color:#16a34a;
+}
+
+.alerta-advertencia{
+
+    background:#fef3c7;
+    border-color:#f59e0b;
+}
+
+.alerta-error{
+
+    background:#fee2e2;
+    border-color:#dc2626;
+}
+
+/* Pie */
+
+.pie-pagina{
+
+    margin-top:40px;
+    padding:25px;
+    text-align:center;
+    background:#0f172a;
+    color:white;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.grupo-componentes{
+
+    flex-direction:column;
+}
+
+.btn{
+
+    width:100%;
+}
+
+.tarjeta-encabezado{
+
+    flex-direction:column;
+    align-items:flex-start;
+}
+
+}

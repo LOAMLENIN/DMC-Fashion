@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Librería de componentes UI para el sistema Help Desk"
+    >
+
+    <title>UI Kit - Help Desk</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="encabezado">
+        <div class="contenedor">
+            <h1>Design System Help Desk</h1>
+
+            <p>
+                Librería de componentes visuales reutilizables para el
+                sistema de gestión de incidentes.
+            </p>
+        </div>
+    </header>
+
+    <main class="contenedor">
+
+        <section class="seccion">
+            <h2>Paleta de colores</h2>
+
+            <div class="paleta">
+                <article class="muestra-color primario">
+                    <span>Primario</span>
+                    <small>#2563EB</small>
+                </article>
+
+                <article class="muestra-color secundario">
+                    <span>Secundario</span>
+                    <small>#475569</small>
+                </article>
+
+                <article class="muestra-color exito">
+                    <span>Éxito</span>
+                    <small>#16A34A</small>
+                </article>
+
+                <article class="muestra-color advertencia">
+                    <span>Advertencia</span>
+                    <small>#F59E0B</small>
+                </article>
+
+                <article class="muestra-color error">
+                    <span>Error</span>
+                    <small>#DC2626</small>
+                </article>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <h2>Botones</h2>
+
+            <p>
+                Estos botones pueden utilizarse en diferentes partes del
+                sistema Help Desk.
+            </p>
+
+            <div class="grupo-componentes">
+                <button class="btn btn-primario" type="button">
+                    Guardar
+                </button>
+
+                <button class="btn btn-secundario" type="button">
+                    Cancelar
+                </button>
+
+                <button class="btn btn-peligro" type="button">
+                    Eliminar
+                </button>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <h2>Campos de formulario</h2>
+
+            <form class="formulario">
+
+                <div class="grupo-formulario">
+                    <label for="titulo">Título del incidente</label>
+
+                    <input
+                        type="text"
+                        id="titulo"
+                        name="titulo"
+                        placeholder="Ejemplo: Error en el servidor"
+                        required
+                    >
+                </div>
+
+                <div class="grupo-formulario">
+                    <label for="categoria">Categoría</label>
+
+                    <select id="categoria" name="categoria" required>
+                        <option value="">Seleccione una opción</option>
+                        <option value="hardware">Hardware</option>
+                        <option value="software">Software</option>
+                        <option value="red">Red</option>
+                    </select>
+                </div>
+
+                <div class="grupo-formulario">
+                    <label for="descripcion">
+                        Descripción del incidente
+                    </label>
+
+                    <textarea
+                        id="descripcion"
+                        name="descripcion"
+                        rows="5"
+                        placeholder="Describa el problema"
+                        required
+                    ></textarea>
+                </div>
+
+                <button class="btn btn-primario" type="submit">
+                    Registrar ticket
+                </button>
+            </form>
+        </section>
+
+        <section class="seccion">
+            <h2>Tarjetas de tickets</h2>
+
+            <div class="contenedor-tarjetas">
+
+                <article class="tarjeta">
+                    <div class="tarjeta-encabezado">
+                        <h3>Problema de red</h3>
+                        <span class="badge badge-alta">Alta</span>
+                    </div>
+
+                    <p>
+                        El equipo no puede conectarse a la red interna de
+                        la empresa.
+                    </p>
+
+                    <p><strong>Código:</strong> INC-001</p>
+                    <p><strong>Estado:</strong> Abierto</p>
+
+                    <button class="btn btn-primario" type="button">
+                        Ver detalles
+                    </button>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="tarjeta-encabezado">
+                        <h3>Error de software</h3>
+                        <span class="badge badge-media">Media</span>
+                    </div>
+
+                    <p>
+                        El programa de inventario no permite iniciar sesión.
+                    </p>
+
+                    <p><strong>Código:</strong> INC-002</p>
+                    <p><strong>Estado:</strong> En proceso</p>
+
+                    <button class="btn btn-secundario" type="button">
+                        Ver detalles
+                    </button>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="tarjeta-encabezado">
+                        <h3>Actualización pendiente</h3>
+                        <span class="badge badge-baja">Baja</span>
+                    </div>
+
+                    <p>
+                        El navegador del equipo necesita una actualización.
+                    </p>
+
+                    <p><strong>Código:</strong> INC-003</p>
+                    <p><strong>Estado:</strong> Pendiente</p>
+
+                    <button class="btn btn-secundario" type="button">
+                        Ver detalles
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="seccion">
+            <h2>Alertas del sistema</h2>
+
+            <div class="alerta alerta-exito" role="alert">
+                <strong>Éxito:</strong>
+                El ticket fue registrado correctamente.
+            </div>
+
+            <div class="alerta alerta-advertencia" role="alert">
+                <strong>Advertencia:</strong>
+                Debe completar todos los campos.
+            </div>
+
+            <div class="alerta alerta-error" role="alert">
+                <strong>Error:</strong>
+                No se pudo guardar el ticket.
+            </div>
+        </section>
+
+        <section class="seccion">
+            <h2>Badges de prioridad</h2>
+
+            <div class="grupo-componentes">
+                <span class="badge badge-alta">Alta</span>
+                <span class="badge badge-media">Media</span>
+                <span class="badge badge-baja">Baja</span>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="pie-pagina">
+        <p>
+            Design System del sistema Help Desk |
+            Universidad Técnica de Manabí
+        </p>
+    </footer>
+
+</body>
+</html>
